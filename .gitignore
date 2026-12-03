@@ -1,0 +1,10 @@
+# Dados de cada aluno nunca sobem: ficam só na máquina dele
+sites/*
+!sites/.gitkeep
+ensaios/
+*.xlsx
+*.csv
+__pycache__/
+*.pyc
+.env
+*.log

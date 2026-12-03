@@ -1,0 +1,34 @@
+{
+  "site": "meusite.com.br",
+  "nome": "Jorge",
+  "sobre": "Portal sobre empreendedorismo, finanças e consumo para o dia a dia do brasileiro.",
+  "temas": ["MEI", "renda extra", "finanças pessoais", "empreender"],
+  "_temas": "preenchido pelo agente a partir das homes; o aluno não informa",
+  "temas_proibidos": ["aposta", "cassino", "adulto", "política"],
+  "pais": "BR",
+  "idioma": "pt",
+  "concorrentes": ["site-que-o-aluno-manda-raspar-1.com.br", "site-que-o-aluno-manda-raspar-2.com.br"],
+  "sites_troca": [
+    {"dominio": "meusite.com.br", "da": 48}
+  ],
+  "paginas_destino": ["https://meusite.com.br/"],
+  "regras_link": "só dofollow",
+  "caixas": [
+    {"email": "voce@seudominio-contato.com.br", "inicio_aquecimento": "2026-10-28", "ja_aquecida": false}
+  ],
+  "horario_rascunhos": "08:00",
+  "follow_up": {"dias_1": 6, "dias_2": 8},
+  "buscas": [
+    "blog MEI", "blog renda extra", "blog finanças pessoais", "melhores blogs de empreendedorismo",
+    "blog dicas para empreender", "blog como ganhar renda extra", "blog organização financeira",
+    "blog pequenos negócios", "blog microempreendedor", "blog educação financeira"
+  ],
+  "ubersuggest": {"via": "mcp", "cota_diaria": 150, "uso_max_dia": 20, "teto_linhas": 1000},
+  "push": {"canal": "claude", "ntfy_topico": ""},
+  "modelos": {
+    "disparo": {"assunto": "Proposta de troca de artigos", "corpo": "..."},
+    "follow1": {"assunto": "Re: Proposta de troca de artigos, [nome do site]", "corpo": "..."},
+    "follow2": {"assunto": "Re: Proposta de troca de artigos, [nome do site]", "corpo": "..."}
+  },
+  "aprovado_pelo_aluno": false
+}
